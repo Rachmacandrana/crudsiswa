@@ -1,4 +1,4 @@
-# Student App
+# Student App 2026
 Aplikasi untuk pengujian konsep Cloud Computing dan ITNSA
 
 ([UKK2025.drawio.png](https://github.com/adinur21/studentapp/blob/main/UKK2025.drawio.png))
